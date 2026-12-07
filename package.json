@@ -24,7 +24,7 @@
     "canvas": "^3.2.3",
     "rehype-katex": "^7.0.1",
     "rehype-mermaid": "^3.0.0",
-    "sharp": "^0.35.4",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
