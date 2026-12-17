@@ -30,8 +30,8 @@ importers:
         specifier: ^1.2.1
         version: 1.2.1
       canvas:
-        specifier: ^3.2.4
-        version: 3.2.4
+        specifier: ^3.2.5
+        version: 3.2.5
       rehype-katex:
         specifier: ^7.0.1
         version: 7.0.1
@@ -1265,8 +1265,8 @@ packages:
     resolution: {integrity: sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ==}
     engines: {node: '>=6'}
 
-  canvas@3.2.4:
-    resolution: {integrity: sha512-SPB2AJmCd31jaF1VQ0nymJKUPwNAg78LVnkWwCDYsA4jcEHnmo2VCU3isAmhUiurJpW13K3KmJxlLi+K9yvUDA==}
+  canvas@3.2.5:
+    resolution: {integrity: sha512-29wkEs6kyjECzDHL/wX+aAnuA6HXTuqSe8KnYcv+nZQw3q8c6m4hXbaxVFc9GfXU64XUfCsTp5upiTinvY4gVg==}
     engines: {node: ^18.12.0 || >= 20.9.0}
 
   ccount@2.0.1:
@@ -5153,7 +5153,7 @@ snapshots:
 
   callsites@3.1.0: {}
 
-  canvas@3.2.4:
+  canvas@3.2.5:
     dependencies:
       node-addon-api: 7.1.1
       prebuild-install: 7.1.3
