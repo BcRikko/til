@@ -19,7 +19,7 @@
     "@astrojs/mdx": "^8.2.0",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
-    "astro": "^7.5.1",
+    "astro": "^7.5.2",
     "baseline-status": "^1.2.1",
     "canvas": "^3.2.5",
     "rehype-katex": "^7.0.1",
