@@ -3,5 +3,6 @@ allowBuilds:
   esbuild: true
   sharp: true
 overrides:
+  katex: 0.18.10
   svgo>css-select: 7.0.0
 minimumReleaseAge: 4320 # 3 days
