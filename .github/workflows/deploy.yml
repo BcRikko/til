@@ -40,7 +40,7 @@ jobs:
       - name: Install, build, and upload your site
         uses: withastro/action@v6.1.4
         with:
-          package-manager: pnpm@11.5.0
+          package-manager: pnpm@12.31.0
 
   deploy:
     needs: build
