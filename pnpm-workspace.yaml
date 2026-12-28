@@ -2,4 +2,6 @@ allowBuilds:
   canvas: true
   esbuild: true
   sharp: true
+overrides:
+  svgo>css-select: 7.0.0
 minimumReleaseAge: 4320 # 3 days
